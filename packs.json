@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "dewier-140k",
+      "name": "Dewier 140k",
+      "file": "dewier-140k.zip",
+      "resolution": "32x",
+      "downloadUrl": "https://github.com/vihaandhiman/starbyte-packs/releases/download/v1.0/dewier-140k.zip"
+    },
+    {
+      "id": "qlassic-32x-red",
+      "name": "Qlassic 32x Red",
+      "file": "qlassic-32x-red.zip",
+      "resolution": "32x",
+      "downloadUrl": "https://github.com/vihaandhiman/starbyte-packs/releases/download/v1.0/qlassic-32x-red.zip"
+    },
+    {
+      "id": "dewier-170k",
+      "name": "Dewier 170k",
+      "file": "dewier-170k.zip",
+      "resolution": "32x",
+      "downloadUrl": "https://github.com/vihaandhiman/starbyte-packs/releases/download/v1.0/dewier-170k.zip"
+    },
+    {
+      "id": "dewier-20k",
+      "name": "Dewier 20k",
+      "file": "dewier-20k.zip",
+      "resolution": "32x",
+      "downloadUrl": "https://github.com/vihaandhiman/starbyte-packs/releases/download/v1.0/dewier-20k.zip"
+    },
+    {
+      "id": "sora-16x",
+      "name": "Sora 16x",
+      "file": "sora-16x.zip",
+      "resolution": "16x",
+      "downloadUrl": "https://github.com/vihaandhiman/starbyte-packs/releases/download/v1.0/sora-16x.zip"
+    }
+  ]
+}
